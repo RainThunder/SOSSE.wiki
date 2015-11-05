@@ -1,4 +1,4 @@
-In Story of Seasons game, an event flag is a number that is used to store miscellaneous data in the game, mostly event condition, etc. Most flag name in the editor are quite descriptive, however some are not. I intend to make a full flag description, however, I probably don't have time to do so. Btw, here are some flags that may interested you:
+In Story of Seasons game, an event flag is a number that is used to store miscellaneous data in the game, mostly event condition, etc. Most flag name in the editor are quite descriptive, however some are not. I intend to make a full flag description, however, I probably don't have time to do so. Btw, here are some flags that might interest you:
 
 * 600 - EASY_MODE: Indicate whether you are playing Seedling Mode or not (1 = Seedling, 0 = Original)
 * 597 - TODAY_EV_LOVE_FLAG: If this flag is equal to 1, you can't trigger another love event today.

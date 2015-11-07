@@ -1,9 +1,9 @@
 In Story of Seasons game, an event flag is a number that is used to store miscellaneous data in the game, mostly event condition, etc. Most flag name in the editor are quite descriptive, however some are not. I intend to make a full documentation for every flag, however, I probably don't have time to do so. Btw, here are some flags that might interest you:
 
-== Difficulty ==
+# Difficulty 
 * 600 - EASY_MODE: Indicate whether you are playing Seedling Mode or not (1 = Seedling, 0 = Original). It was implemented in General Editor for convenience.
 
-== Trade flags ==
+# Trade flags
 * 185 - EV_STORY_NEW_TRADE_ALPS_FLAG, 428 - TRADE_COUNTRY_ENCOUNTER_ALPS, 453 - TRADE_OPEN_FLAG_ALPS: Set all to 1 to fully unlock Cabin Country.
 * 186 - EV_STORY_NEW_TRADE_JAPAN_FLAG, 429 - TRADE_COUNTRY_ENCOUNTER_JAPAN, 454 - TRADE_OPEN_FLAG_JAPAN: Set all to 1 to fully unlock Sakura Country.
 * 187 - EV_STORY_NEW_TRADE_AMERICA_FLAG, 430 - TRADE_COUNTRY_ENCOUNTER_AMERICA, 455 - TRADE_OPEN_FLAG_AMERICA: Set all to 1 to fully unlock Wheat Country.
@@ -13,7 +13,7 @@ In Story of Seasons game, an event flag is a number that is used to store miscel
 
 **All trade flags above were implemented in Vendor Editor. You don't need to edit them manually.**
 
-== Other flags ==
+# Other flags
 * 597 - TODAY_EV_LOVE_FLAG: If this flag is equal to 1, you can't trigger another love event today.
 * WILD_ANIMAL_RESERVE_...: If this flags is equal to 1, you will be gifted a wild animal if you enter the Trade Depot and the respective vendor is present.
 * 421 - EYE_COLOR_GET_ODDEYE: Odd Eyed customization (1 = Unlocked, 0 = Locked)

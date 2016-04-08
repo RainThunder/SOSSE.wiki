@@ -18,5 +18,7 @@ In Story of Seasons game, an event flag is a number that is used to store miscel
 * WILD_ANIMAL_RESERVE_...: If this flags is equal to 1, you will be gifted a wild animal if you enter the Trade Depot and the respective vendor is present.
 * 421 - EYE_COLOR_GET_ODDEYE: Odd Eyed customization (1 = Unlocked, 0 = Locked)
 * VICTORY_..._COUNT (400 - 411): Number of festival won in each category.
-* 75 - GAME_CLEAR: Equal to 1 if the game is cleared at least once (New Game + unlocked)
+* 75 - GAME_CLEAR: Equal to 1 if the game is cleared at least once (which means New Game + is unlocked).
+* 103 - OFFERING_COUNT: Number of gifts that is offered to Dessie.
+* 555 - OFFERING_FLAG: Indicates whether or not the offering has been made today.
 * BOOKSHELF_ and FirstCheck flags are only used for tutorial purpose.
